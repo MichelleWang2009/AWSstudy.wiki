@@ -1,0 +1,26 @@
+
+Total preparing period: (25 days, 200-230 study hours) 
+
+1.Knowledge Prep:
+
+ * Udemy Stephane course. https://www.udemy.com/share/102CZ73@gyrHfAOt13wPCcvXMdGf9O5IbJj3ECWYVyN8bdile-6-X6eA_kk6arDoJUwWP5JP/
+Based on the my coworkers' feedback and my own experience, I believe this is one of the most popular courses of preparing SAA exam in the market. It definitely covers tons of details, almost every topic within the scope of the exam. The duration is about 27 hours, but I needed almost 50-60 hours to really digest and understand the course. So definitely block some fully committed time to go through this. 
+
+* Knowledge summary cheatsheet: Coding N Concept.  https://codingnconcepts.com/aws/aws-certified-solutions-architect-associate/. 
+Since it didn’t need take lots of time to go through it, it helped me quickly review everything I just learnt from Udemy class and connect all the spots together. If you do have more time, feel free to go through Udemy course one more time. 
+
+* Youtube video: https://youtube.com/playlist?list=PL_0RK_1F4sTCdiXliNXqcRRnpiDiXhQLV. 
+This youtuber will analyze the practice test questions and share what is the best way to select the correct answer quickly.
+
+2. Practice Test： 
+
+* Whizlabs: https://www.whizlabs.com/aws-solutions-architect-associate/
+I have done one whole practice test, and complete the session test of EC2 and VPC to help me review the knowledge. From difficulty level, it is very similar to the actual exam. It is definitely much easier than exams on Tutorial Dojo. 
+
+* Tutorial Dojo： https://portal.tutorialsdojo.com/courses/aws-certified-solutions-architect-associate-practice-exams/. 
+I completed almost 6 practice tests, and average score between 50-60%. It is better to treat it as a study tool, since the difficulty level is much higher than the actual exam. Normally, I used 100 mins to finish the exam and spent another 2 hrs at least to review the answer explanations. Once you get used to the length of questions in Tutorial Dojo, you will feel much more comfortable in the actual exam. Once you completed 3-4 practices tests in TD, I recommend to read through those 15 cheatsheets prepared by TD, it did help easily to eliminate wrong options. 
+
+Hope all this will also help you pass the exam! 
+
+
+
